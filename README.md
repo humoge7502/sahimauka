@@ -13,3 +13,7 @@ every item links to its official source. Never miss a deadline.**
 ## Update pipeline
 `ingest/ingest.py` runs on a schedule, regenerates the feed, and pushes it — the app always
 shows the live state of official sources.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
